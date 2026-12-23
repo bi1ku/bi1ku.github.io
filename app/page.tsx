@@ -62,7 +62,7 @@ const experience = [
       "Developed AprilTag localization and autonomous alignment, multithreaded controls, and a reusable command-based architecture. Built the team website and taught workshops for a team of about 32 members.",
   },
   {
-    dates: "Feb 2022 — Sep 2025",
+    dates: "Feb 2022 — Sep 2024",
     organization: "Future Sphere Education",
     role: "Software Engineer Intern",
     description:
